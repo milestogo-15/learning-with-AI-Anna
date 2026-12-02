@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Practice spoken Kannada with Anna using everyday university situations and the Alar dictionary.">
+  <meta name="theme-color" content="#f7f5ec">
+  <title>AI Anna · Speak Kannada</title>
+  <link rel="stylesheet" href="/course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to practice</a>
+  <header class="top"><div class="shell top-inner">
+    <a href="#home" class="brand"><span class="brand-icon" lang="kn" aria-hidden="true">ಅ</span><span>AI Anna<small>Kannada tutor</small></span></a>
+    <button class="secondary" type="button" id="account">Sign in</button>
+  </div></header>
+  <main class="shell" id="main" tabindex="-1">
+    <div id="view" aria-busy="true"><p class="notice">Loading the course…</p></div>
+    <p id="app-status" class="notice" role="status"></p>
+    <footer><span>Dictionary by V. Krishna</span><a href="https://github.com/alar-dict/data" target="_blank" rel="noreferrer">Alar data and license ↗</a></footer>
+  </main>
+  <dialog id="account-dialog" aria-labelledby="account-title"><form method="dialog"><button class="close" aria-label="Close sign-in">×</button></form><div id="account-content"></div></dialog>
+  <script src="/course.mjs" type="module"></script>
+</body>
+</html>

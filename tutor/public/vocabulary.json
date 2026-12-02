@@ -1,0 +1,2563 @@
+{
+  "source": {
+    "name": "Alar Kannada–English dictionary",
+    "author": "V. Krishna",
+    "repository": "https://github.com/alar-dict/data",
+    "commit_sha": "8651ccf8e92184ca17e234eeb6c947d8d52dd5c4",
+    "yaml_sha256": "9242a255d166736b81eec1035fddcaa6f5a4af76fdaf33e53784ff2aba891294",
+    "license": "ODbL-1.0",
+    "license_uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+  },
+  "batches": [
+    {
+      "id": "numbers",
+      "words": [
+        {
+          "id": 138022,
+          "headword": "ಶೂನ್ಯ",
+          "phone": "śunya",
+          "roman": "shunya",
+          "meaning": "zero",
+          "definitionId": 181257,
+          "ordinal": 7,
+          "pos": "noun"
+        },
+        {
+          "id": 29081,
+          "headword": "ಒಂದು",
+          "phone": "ondu",
+          "roman": "ondu",
+          "meaning": "one",
+          "definitionId": 187663,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 27127,
+          "headword": "ಎರಡು",
+          "phone": "eraḍu",
+          "roman": "eradu",
+          "meaning": "two",
+          "definitionId": 271630,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 123063,
+          "headword": "ಮೂರು",
+          "phone": "mūru",
+          "roman": "mooru",
+          "meaning": "three",
+          "definitionId": 289116,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 87321,
+          "headword": "ನಾಲ್ಕು",
+          "phone": "nālku",
+          "roman": "naalku",
+          "meaning": "four",
+          "definitionId": 191215,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 28878,
+          "headword": "ಐದು",
+          "phone": "aidu",
+          "roman": "aidu",
+          "meaning": "five",
+          "definitionId": 293496,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 17632,
+          "headword": "ಆರು",
+          "phone": "āru",
+          "roman": "aaru",
+          "meaning": "six",
+          "definitionId": 290863,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 28669,
+          "headword": "ಏಳು",
+          "phone": "ēḷu",
+          "roman": "eelu",
+          "meaning": "seven",
+          "definitionId": 184759,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 26055,
+          "headword": "ಎಂಟು",
+          "phone": "eṇṭu",
+          "roman": "entu",
+          "meaning": "eight",
+          "definitionId": 302426,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 29097,
+          "headword": "ಒಂಬತ್ತು",
+          "phone": "ombattu",
+          "roman": "ombattu",
+          "meaning": "nine",
+          "definitionId": 324639,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 150932,
+          "headword": "ಹತ್ತು",
+          "phone": "hattu",
+          "roman": "hattu",
+          "meaning": "ten",
+          "definitionId": 254417,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 151150,
+          "headword": "ಹನ್ನೊಂದು",
+          "phone": "hannondu",
+          "roman": "hannondu",
+          "meaning": "eleven",
+          "definitionId": 312378,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151147,
+          "headword": "ಹನ್ನೆರಡು",
+          "phone": "hanneraḍu",
+          "roman": "hanneradu",
+          "meaning": "twelve",
+          "definitionId": 324884,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151037,
+          "headword": "ಹದಿಮೂರು",
+          "phone": "hadimūru",
+          "roman": "hadimooru",
+          "meaning": "thirteen",
+          "definitionId": 259652,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151016,
+          "headword": "ಹದಿನಾಕು",
+          "phone": "hadināku",
+          "roman": "hadinaaku",
+          "meaning": "fourteen",
+          "definitionId": 269490,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151033,
+          "headword": "ಹದಿನೈದು",
+          "phone": "hadinaidu",
+          "roman": "hadinaidu",
+          "meaning": "fifteen",
+          "definitionId": 180794,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151018,
+          "headword": "ಹದಿನಾರು",
+          "phone": "hadināru",
+          "roman": "hadinaaru",
+          "meaning": "sixteen",
+          "definitionId": 196084,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151029,
+          "headword": "ಹದಿನೇಳು",
+          "phone": "hadinēḷu",
+          "roman": "hadineelu",
+          "meaning": "seventeen",
+          "definitionId": 225860,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151025,
+          "headword": "ಹದಿನೆಂಟು",
+          "phone": "hadineṇṭu",
+          "roman": "hadinentu",
+          "meaning": "eighteen",
+          "definitionId": 268720,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 150946,
+          "headword": "ಹತ್ತೊಂಬತ್ತು",
+          "phone": "hattombattu",
+          "roman": "hattombattu",
+          "meaning": "nineteen",
+          "definitionId": 241606,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 20169,
+          "headword": "ಇಪ್ಪತ್ತು",
+          "phone": "ippattu",
+          "roman": "ippattu",
+          "meaning": "twenty",
+          "definitionId": 265952,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 123245,
+          "headword": "ಮೂವತ್ತು",
+          "phone": "mūvattu",
+          "roman": "moovattu",
+          "meaning": "thirty",
+          "definitionId": 258880,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 86021,
+          "headword": "ನಲವತ್ತು",
+          "phone": "nalavattu",
+          "roman": "nalavattu",
+          "meaning": "forty",
+          "definitionId": 208407,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 28968,
+          "headword": "ಐವತ್ತು",
+          "phone": "aivattu",
+          "roman": "aivattu",
+          "meaning": "fifty",
+          "definitionId": 303064,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 91379,
+          "headword": "ನೂರು",
+          "phone": "nu1ru",
+          "roman": "nooru",
+          "meaning": "hundred",
+          "definitionId": 199305,
+          "ordinal": 1,
+          "pos": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "everyday",
+      "words": [
+        {
+          "id": 85679,
+          "headword": "ನಮಸ್ಕಾರ",
+          "phone": "namaskāra",
+          "roman": "namaskaara",
+          "meaning": "greeting",
+          "definitionId": 179167,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 83830,
+          "headword": "ಧನ್ಯವಾದ",
+          "phone": "dhanya vāda",
+          "roman": "dhanya vaada",
+          "meaning": "thanks",
+          "definitionId": 319751,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 112298,
+          "headword": "ಬೇಕು",
+          "phone": "bēku",
+          "roman": "beeku",
+          "meaning": "need",
+          "definitionId": 162572,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 142961,
+          "headword": "ಸರಿ",
+          "phone": "sari",
+          "roman": "sari",
+          "meaning": "right",
+          "definitionId": 208668,
+          "ordinal": 9,
+          "pos": "noun"
+        },
+        {
+          "id": 107380,
+          "headword": "ಬರು",
+          "phone": "baru",
+          "roman": "baru",
+          "meaning": "come",
+          "definitionId": 242407,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 156431,
+          "headword": "ಹೋಗು",
+          "phone": "hōgu",
+          "roman": "hoogu",
+          "meaning": "go",
+          "definitionId": 316720,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 50042,
+          "headword": "ಕೊಡು",
+          "phone": "koḍu",
+          "roman": "kodu",
+          "meaning": "give",
+          "definitionId": 171144,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 76680,
+          "headword": "ತೆಗೆ",
+          "phone": "tege",
+          "roman": "tege",
+          "meaning": "take",
+          "definitionId": 198621,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 155447,
+          "headword": "ಹೇಳು",
+          "phone": "hēḷu",
+          "roman": "heelu",
+          "meaning": "tell",
+          "definitionId": 330312,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 48808,
+          "headword": "ಕೇಳು",
+          "phone": "kēḷu",
+          "roman": "keelu",
+          "meaning": "hear",
+          "definitionId": 244989,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 92769,
+          "headword": "ನೋಡು",
+          "phone": "nōḍu",
+          "roman": "noodu",
+          "meaning": "see",
+          "definitionId": 211489,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 119069,
+          "headword": "ಮಾತು",
+          "phone": "mātu",
+          "roman": "maatu",
+          "meaning": "speech",
+          "definitionId": 187831,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 155214,
+          "headword": "ಹೆಸರು",
+          "phone": "hesaru",
+          "roman": "hesaru",
+          "meaning": "name",
+          "definitionId": 223691,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 90500,
+          "headword": "ನೀನು",
+          "phone": "nīnu",
+          "roman": "neenu",
+          "meaning": "you",
+          "definitionId": 334762,
+          "ordinal": 1,
+          "pos": "pronoun"
+        },
+        {
+          "id": 125887,
+          "headword": "ಯಾರು",
+          "phone": "yāru",
+          "roman": "yaaru",
+          "meaning": "who",
+          "definitionId": 223975,
+          "ordinal": 1,
+          "pos": "pronoun"
+        },
+        {
+          "id": 28485,
+          "headword": "ಏನು",
+          "phone": "ēnu",
+          "roman": "eenu",
+          "meaning": "what",
+          "definitionId": 257910,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 155282,
+          "headword": "ಹೇಗೆ",
+          "phone": "hēge",
+          "roman": "heege",
+          "meaning": "how",
+          "definitionId": 165874,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 125762,
+          "headword": "ಯಾಕೆ",
+          "phone": "yāke",
+          "roman": "yaake",
+          "meaning": "why",
+          "definitionId": 159233,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 125924,
+          "headword": "ಯಾವುದು",
+          "phone": "yāvudu",
+          "roman": "yaavudu",
+          "meaning": "which",
+          "definitionId": 156812,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 125893,
+          "headword": "ಯಾವ",
+          "phone": "yāva",
+          "roman": "yaava",
+          "meaning": "which",
+          "definitionId": 188376,
+          "ordinal": 1,
+          "pos": "pronoun"
+        },
+        {
+          "id": 20003,
+          "headword": "ಇದು",
+          "phone": "idu",
+          "roman": "idu",
+          "meaning": "this",
+          "definitionId": 324169,
+          "ordinal": 1,
+          "pos": "pronoun"
+        },
+        {
+          "id": 5382,
+          "headword": "ಅದು",
+          "phone": "adu",
+          "roman": "adu",
+          "meaning": "that",
+          "definitionId": 206921,
+          "ordinal": 1,
+          "pos": "pronoun"
+        },
+        {
+          "id": 143915,
+          "headword": "ಸಹಾಯ",
+          "phone": "sahāya",
+          "roman": "sahaaya",
+          "meaning": "help",
+          "definitionId": 218296,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 11387,
+          "headword": "ಅರ್ಥ",
+          "phone": "artha",
+          "roman": "artha",
+          "meaning": "meaning",
+          "definitionId": 257547,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 149712,
+          "headword": "ಸ್ನೇಹಿತ",
+          "phone": "snēhita",
+          "roman": "sneehita",
+          "meaning": "friend",
+          "definitionId": 218987,
+          "ordinal": 1,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "groceries",
+      "words": [
+        {
+          "id": 1887,
+          "headword": "ಅಕ್ಕಿ",
+          "phone": "akki",
+          "roman": "akki",
+          "meaning": "rice",
+          "definitionId": 168884,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 152654,
+          "headword": "ಹಾಲು",
+          "phone": "hālu",
+          "roman": "haalu",
+          "meaning": "milk",
+          "definitionId": 252991,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 24263,
+          "headword": "ಉಪ್ಪು",
+          "phone": "uppu",
+          "roman": "uppu",
+          "meaning": "salt",
+          "definitionId": 161372,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 140651,
+          "headword": "ಸಕ್ಕರೆ",
+          "phone": "sakkare",
+          "roman": "sakkare",
+          "meaning": "sugar",
+          "definitionId": 205170,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 26665,
+          "headword": "ಎಣ್ಣೆ",
+          "phone": "eṇṇe",
+          "roman": "enne",
+          "meaning": "oil",
+          "definitionId": 231524,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 153170,
+          "headword": "ಹಿಟ್ಟು",
+          "phone": "hiṭṭu",
+          "roman": "hittu",
+          "meaning": "flour",
+          "definitionId": 259807,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 59836,
+          "headword": "ಗೋಧಿ",
+          "phone": "gōdhi",
+          "roman": "goodhi",
+          "meaning": "wheat",
+          "definitionId": 191208,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 127129,
+          "headword": "ರಾಗಿ",
+          "phone": "rāgi",
+          "roman": "raagi",
+          "meaning": "millet",
+          "definitionId": 333228,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 21305,
+          "headword": "ಈರುಳ್ಳಿ",
+          "phone": "īruḷḷi",
+          "roman": "eerulli",
+          "meaning": "onion",
+          "definitionId": 208717,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 112233,
+          "headword": "ಬೆಳ್ಳುಳ್ಳಿ",
+          "phone": "beḷḷuḷḷi",
+          "roman": "bellulli",
+          "meaning": "garlic",
+          "definitionId": 251450,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 137821,
+          "headword": "ಶುಂಠಿ",
+          "phone": "śuṇṭhi",
+          "roman": "shunthi",
+          "meaning": "ginger",
+          "definitionId": 296445,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 123570,
+          "headword": "ಮೆಣಸು",
+          "phone": "meṇasu",
+          "roman": "menasu",
+          "meaning": "pepper",
+          "definitionId": 302665,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 119896,
+          "headword": "ಮಾವು",
+          "phone": "māvu",
+          "roman": "maavu",
+          "meaning": "mango",
+          "definitionId": 289573,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 87535,
+          "headword": "ನಿಂಬೆ",
+          "phone": "nimbe",
+          "roman": "nimbe",
+          "meaning": "lemon",
+          "definitionId": 196189,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 72704,
+          "headword": "ತರಕಾರಿ",
+          "phone": "tarakāri",
+          "roman": "tarakaari",
+          "meaning": "vegetable",
+          "definitionId": 283405,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 150846,
+          "headword": "ಹಣ್ಣು",
+          "phone": "haṇṇu",
+          "roman": "hannu",
+          "meaning": "fruit",
+          "definitionId": 297143,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 153904,
+          "headword": "ಹುಣಸೆ",
+          "phone": "huṇase",
+          "roman": "hunase",
+          "meaning": "tamarind",
+          "definitionId": 176658,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 33422,
+          "headword": "ಕಡಲೆ",
+          "phone": "kaḍale",
+          "roman": "kadale",
+          "meaning": "gram",
+          "definitionId": 309126,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 111858,
+          "headword": "ಬೆಲ್ಲ",
+          "phone": "bella",
+          "roman": "bella",
+          "meaning": "jaggery",
+          "definitionId": 162931,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 123478,
+          "headword": "ಮೆಂತ್ಯ",
+          "phone": "mentya",
+          "roman": "mentya",
+          "meaning": "fenugreek",
+          "definitionId": 299841,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 68397,
+          "headword": "ಜೀರಿಗೆ",
+          "phone": "jīrige",
+          "roman": "jeerige",
+          "meaning": "cumin",
+          "definitionId": 159657,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 189,
+          "headword": "ಅಂಗಡಿ",
+          "phone": "aŋgaḍi",
+          "roman": "anggadi",
+          "meaning": "shop",
+          "definitionId": 326092,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 119618,
+          "headword": "ಮಾರುಕಟ್ಟೆ",
+          "phone": "mārukaṭṭe",
+          "roman": "maarukatte",
+          "meaning": "market",
+          "definitionId": 268057,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 111832,
+          "headword": "ಬೆಲೆ",
+          "phone": "bele",
+          "roman": "bele",
+          "meaning": "price",
+          "definitionId": 253783,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 76373,
+          "headword": "ತೂಕ",
+          "phone": "tūka",
+          "roman": "tooka",
+          "meaning": "weight",
+          "definitionId": 276250,
+          "ordinal": 1,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "words": [
+        {
+          "id": 132242,
+          "headword": "ವಾಹನ",
+          "phone": "vāhana",
+          "roman": "vaahana",
+          "meaning": "vehicle",
+          "definitionId": 200230,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 63070,
+          "headword": "ಚಾಲಕ",
+          "phone": "cālaka",
+          "roman": "caalaka",
+          "meaning": "driver",
+          "definitionId": 220394,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 108647,
+          "headword": "ಬಾಡಿಗೆ",
+          "phone": "bāḍige",
+          "roman": "baadige",
+          "meaning": "rent",
+          "definitionId": 173384,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 150764,
+          "headword": "ಹಣ",
+          "phone": "haṇa",
+          "roman": "hana",
+          "meaning": "money",
+          "definitionId": 234303,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 81089,
+          "headword": "ದುಡ್ಡು",
+          "phone": "duḍḍu",
+          "roman": "duddu",
+          "meaning": "money",
+          "definitionId": 173527,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 79299,
+          "headword": "ದರ",
+          "phone": "dara",
+          "roman": "dara",
+          "meaning": "price",
+          "definitionId": 194136,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 143561,
+          "headword": "ಸವಾರಿ",
+          "phone": "savāri",
+          "roman": "savaari",
+          "meaning": "ride",
+          "definitionId": 265737,
+          "ordinal": 7,
+          "pos": "noun"
+        },
+        {
+          "id": 104558,
+          "headword": "ಪ್ರಯಾಣ",
+          "phone": "prayāṇa",
+          "roman": "prayaana",
+          "meaning": "travel",
+          "definitionId": 279969,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 127040,
+          "headword": "ರಸ್ತೆ",
+          "phone": "raste",
+          "roman": "raste",
+          "meaning": "road",
+          "definitionId": 171099,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 110701,
+          "headword": "ಬೀದಿ",
+          "phone": "bīdi",
+          "roman": "beedi",
+          "meaning": "street",
+          "definitionId": 183355,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 25649,
+          "headword": "ಊರು",
+          "phone": "ūru",
+          "roman": "ooru",
+          "meaning": "town",
+          "definitionId": 225916,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 85022,
+          "headword": "ನಗರ",
+          "phone": "nagara",
+          "roman": "nagara",
+          "meaning": "city",
+          "definitionId": 167380,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 89595,
+          "headword": "ನಿಲ್ದಾಣ",
+          "phone": "nildāṇa",
+          "roman": "nildaana",
+          "meaning": "station",
+          "definitionId": 227653,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 81815,
+          "headword": "ದೂರ",
+          "phone": "dūra",
+          "roman": "doora",
+          "meaning": "far",
+          "definitionId": 271878,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 150918,
+          "headword": "ಹತ್ತಿರ",
+          "phone": "hattira",
+          "roman": "hattira",
+          "meaning": "near",
+          "definitionId": 221076,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 89600,
+          "headword": "ನಿಲ್ಲು",
+          "phone": "nillu",
+          "roman": "nillu",
+          "meaning": "stop",
+          "definitionId": 312543,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 28526,
+          "headword": "ಏರು",
+          "phone": "ēru",
+          "roman": "eeru",
+          "meaning": "climb",
+          "definitionId": 311731,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 75095,
+          "headword": "ತಿರುಗು",
+          "phone": "tirugu",
+          "roman": "tirugu",
+          "meaning": "turn",
+          "definitionId": 171669,
+          "ordinal": 4,
+          "pos": "verb"
+        },
+        {
+          "id": 135194,
+          "headword": "ವೇಗ",
+          "phone": "vēga",
+          "roman": "veega",
+          "meaning": "speed",
+          "definitionId": 158415,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 112305,
+          "headword": "ಬೇಗ",
+          "phone": "bēga",
+          "roman": "beega",
+          "meaning": "quickly",
+          "definitionId": 317382,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 40717,
+          "headword": "ಕಾರು",
+          "phone": "kāṛu",
+          "roman": "kaariu",
+          "meaning": "car",
+          "definitionId": 207493,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 107950,
+          "headword": "ಬಸ್ಸು",
+          "phone": "bassu",
+          "roman": "bassu",
+          "meaning": "bus",
+          "definitionId": 298987,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 128258,
+          "headword": "ರೈಲು",
+          "phone": "railu",
+          "roman": "railu",
+          "meaning": "train",
+          "definitionId": 271587,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 61512,
+          "headword": "ಚಕ್ರ",
+          "phone": "cakra",
+          "roman": "cakra",
+          "meaning": "wheel",
+          "definitionId": 277979,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 139426,
+          "headword": "ಸಂಚಾರ",
+          "phone": "sancāra",
+          "roman": "sancaara",
+          "meaning": "movement",
+          "definitionId": 293080,
+          "ordinal": 4,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "words": [
+        {
+          "id": 32663,
+          "headword": "ಕಚೇರಿ",
+          "phone": "kacēri",
+          "roman": "kaceeri",
+          "meaning": "office",
+          "definitionId": 294289,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 48334,
+          "headword": "ಕೆಲಸ",
+          "phone": "kelasa",
+          "roman": "kelasa",
+          "meaning": "work",
+          "definitionId": 234423,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 141937,
+          "headword": "ಸಭೆ",
+          "phone": "sabhe",
+          "roman": "sabhe",
+          "meaning": "meeting",
+          "definitionId": 265427,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 62352,
+          "headword": "ಚರ್ಚೆ",
+          "phone": "carce",
+          "roman": "carce",
+          "meaning": "discussion",
+          "definitionId": 312010,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 104785,
+          "headword": "ಪ್ರಶ್ನೆ",
+          "phone": "praśne",
+          "roman": "prashne",
+          "meaning": "question",
+          "definitionId": 254501,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 22461,
+          "headword": "ಉತ್ತರ",
+          "phone": "uttara",
+          "roman": "uttara",
+          "meaning": "answer",
+          "definitionId": 188186,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 39373,
+          "headword": "ಕಾಗದ",
+          "phone": "kāgada",
+          "roman": "kaagada",
+          "meaning": "paper",
+          "definitionId": 281629,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 129670,
+          "headword": "ಲೇಖನಿ",
+          "phone": "lēkhani",
+          "roman": "leekhani",
+          "meaning": "pen",
+          "definitionId": 201313,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 100917,
+          "headword": "ಪುಸ್ತಕ",
+          "phone": "pustaka",
+          "roman": "pustaka",
+          "meaning": "book",
+          "definitionId": 287554,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 31188,
+          "headword": "ಓದು",
+          "phone": "ōdu",
+          "roman": "oodu",
+          "meaning": "read",
+          "definitionId": 195869,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 33374,
+          "headword": "ಕಡತ",
+          "phone": "kaḍata",
+          "roman": "kadata",
+          "meaning": "file",
+          "definitionId": 231125,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 126122,
+          "headword": "ಯೋಜನೆ",
+          "phone": "yōjane",
+          "roman": "yoojane",
+          "meaning": "plan",
+          "definitionId": 193628,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 130717,
+          "headword": "ವರದಿ",
+          "phone": "varadi",
+          "roman": "varadi",
+          "meaning": "report",
+          "definitionId": 308119,
+          "ordinal": 5,
+          "pos": "noun"
+        },
+        {
+          "id": 146734,
+          "headword": "ಸುದ್ದಿ",
+          "phone": "suddi",
+          "roman": "suddi",
+          "meaning": "news",
+          "definitionId": 269520,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 7157,
+          "headword": "ಅನುಮತಿ",
+          "phone": "anumati",
+          "roman": "anumati",
+          "meaning": "permission",
+          "definitionId": 259436,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 30010,
+          "headword": "ಒಪ್ಪಿಗೆ",
+          "phone": "oppige",
+          "roman": "oppige",
+          "meaning": "consent",
+          "definitionId": 319249,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 134699,
+          "headword": "ವಿಳಂಬ",
+          "phone": "viḷamba",
+          "roman": "vilamba",
+          "meaning": "delay",
+          "definitionId": 319717,
+          "ordinal": 5,
+          "pos": "noun"
+        },
+        {
+          "id": 140068,
+          "headword": "ಸಂಬಳ",
+          "phone": "sambaḷa",
+          "roman": "sambala",
+          "meaning": "salary",
+          "definitionId": 294574,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 143946,
+          "headword": "ಸಹೋದ್ಯೋಗಿ",
+          "phone": "sahōdyōgi",
+          "roman": "sahoodyoogi",
+          "meaning": "colleague",
+          "definitionId": 318501,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 92796,
+          "headword": "ನೌಕರ",
+          "phone": "naukara",
+          "roman": "naukara",
+          "meaning": "employee",
+          "definitionId": 226339,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 155820,
+          "headword": "ಹೊಣೆ",
+          "phone": "hoṇe",
+          "roman": "hone",
+          "meaning": "responsibility",
+          "definitionId": 300878,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 142208,
+          "headword": "ಸಮಸ್ಯೆ",
+          "phone": "samasye",
+          "roman": "samasye",
+          "meaning": "problem",
+          "definitionId": 269746,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 96621,
+          "headword": "ಪರಿಹಾರ",
+          "phone": "pari hāra",
+          "roman": "pari haara",
+          "meaning": "solution",
+          "definitionId": 214515,
+          "ordinal": 5,
+          "pos": "noun"
+        },
+        {
+          "id": 143335,
+          "headword": "ಸಲಹೆ",
+          "phone": "salahe",
+          "roman": "salahe",
+          "meaning": "advice",
+          "definitionId": 336278,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 145550,
+          "headword": "ಸಿದ್ಧತೆ",
+          "phone": "siddhate",
+          "roman": "siddhate",
+          "meaning": "preparation",
+          "definitionId": 237221,
+          "ordinal": 2,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "words": [
+        {
+          "id": 25497,
+          "headword": "ಊಟ",
+          "phone": "ūṭa",
+          "roman": "oota",
+          "meaning": "meal",
+          "definitionId": 182132,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 74699,
+          "headword": "ತಿಂಡಿ",
+          "phone": "tinḍi",
+          "roman": "tindi",
+          "meaning": "food",
+          "definitionId": 324471,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 7517,
+          "headword": "ಅನ್ನ",
+          "phone": "anna",
+          "roman": "anna",
+          "meaning": "cooked rice",
+          "definitionId": 167515,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 128284,
+          "headword": "ರೊಟ್ಟಿ",
+          "phone": "roṭṭi",
+          "roman": "rotti",
+          "meaning": "bread",
+          "definitionId": 204558,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 4233,
+          "headword": "ಅಡುಗೆ",
+          "phone": "aḍuge",
+          "roman": "aduge",
+          "meaning": "cooking",
+          "definitionId": 298017,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 90624,
+          "headword": "ನೀರು",
+          "phone": "nīru",
+          "roman": "neeru",
+          "meaning": "water",
+          "definitionId": 185247,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 40218,
+          "headword": "ಕಾಫಿ",
+          "phone": "kāphi",
+          "roman": "kaaphi",
+          "meaning": "coffee",
+          "definitionId": 339969,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 115915,
+          "headword": "ಮಜ್ಜಿಗೆ",
+          "phone": "majjige",
+          "roman": "majjige",
+          "meaning": "buttermilk",
+          "definitionId": 190951,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 68982,
+          "headword": "ಜೇನು",
+          "phone": "jēnu",
+          "roman": "jeenu",
+          "meaning": "honey",
+          "definitionId": 224214,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 111593,
+          "headword": "ಬೆಣ್ಣೆ",
+          "phone": "beṇṇe",
+          "roman": "benne",
+          "meaning": "butter",
+          "definitionId": 322930,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 75923,
+          "headword": "ತುಪ್ಪ",
+          "phone": "tuppa",
+          "roman": "tuppa",
+          "meaning": "ghee",
+          "definitionId": 335979,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 124748,
+          "headword": "ಮೊಟ್ಟೆ",
+          "phone": "moṭṭe",
+          "roman": "motte",
+          "meaning": "egg",
+          "definitionId": 333280,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 120596,
+          "headword": "ಮೀನು",
+          "phone": "mīnu",
+          "roman": "meenu",
+          "meaning": "fish",
+          "definitionId": 255293,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 118896,
+          "headword": "ಮಾಂಸ",
+          "phone": "māmsa",
+          "roman": "maamsa",
+          "meaning": "flesh",
+          "definitionId": 274162,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 51593,
+          "headword": "ಕೋಳಿ",
+          "phone": "kōḷi",
+          "roman": "kooli",
+          "meaning": "hen",
+          "definitionId": 228497,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 145852,
+          "headword": "ಸಿಹಿ",
+          "phone": "sihi",
+          "roman": "sihi",
+          "meaning": "sweet",
+          "definitionId": 160840,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 154283,
+          "headword": "ಹುಳಿ",
+          "phone": "huḷi",
+          "roman": "huli",
+          "meaning": "sour",
+          "definitionId": 247671,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 110332,
+          "headword": "ಬಿಸಿ",
+          "phone": "bisi",
+          "roman": "bisi",
+          "meaning": "hot",
+          "definitionId": 332485,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 71984,
+          "headword": "ತಣ್ಣಗೆ",
+          "phone": "taṇṇage",
+          "roman": "tannage",
+          "meaning": "cold",
+          "definitionId": 279483,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 127845,
+          "headword": "ರುಚಿ",
+          "phone": "ruci",
+          "roman": "ruci",
+          "meaning": "taste",
+          "definitionId": 303233,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 152035,
+          "headword": "ಹಸಿವು",
+          "phone": "hasivu",
+          "roman": "hasivu",
+          "meaning": "hunger",
+          "definitionId": 292269,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 108879,
+          "headword": "ಬಾಯಾರಿಕೆ",
+          "phone": "bāyārike",
+          "roman": "baayaarike",
+          "meaning": "thirst",
+          "definitionId": 329364,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 44559,
+          "headword": "ಕುಡಿ",
+          "phone": "kuḍi",
+          "roman": "kudi",
+          "meaning": "drink",
+          "definitionId": 268402,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 74930,
+          "headword": "ತಿನ್ನು",
+          "phone": "tinnu",
+          "roman": "tinnu",
+          "meaning": "eat",
+          "definitionId": 275024,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 71728,
+          "headword": "ತಟ್ಟೆ",
+          "phone": "taṭṭe",
+          "roman": "tatte",
+          "meaning": "plate",
+          "definitionId": 161879,
+          "ordinal": 3,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "words": [
+        {
+          "id": 117080,
+          "headword": "ಮನೆ",
+          "phone": "mane",
+          "roman": "mane",
+          "meaning": "house",
+          "definitionId": 285344,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 49911,
+          "headword": "ಕೊಠಡಿ",
+          "phone": "koṭhaḍi",
+          "roman": "kothadi",
+          "meaning": "room",
+          "definitionId": 246074,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 108547,
+          "headword": "ಬಾಗಿಲು",
+          "phone": "bāgilu",
+          "roman": "baagilu",
+          "meaning": "door",
+          "definitionId": 206076,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 42220,
+          "headword": "ಕಿಟಕಿ",
+          "phone": "kiṭaki",
+          "roman": "kitaki",
+          "meaning": "window",
+          "definitionId": 203036,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 59725,
+          "headword": "ಗೋಡೆ",
+          "phone": "gōḍe",
+          "roman": "goode",
+          "meaning": "wall",
+          "definitionId": 169414,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 91892,
+          "headword": "ನೆಲ",
+          "phone": "nela",
+          "roman": "nela",
+          "meaning": "ground",
+          "definitionId": 278637,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 124076,
+          "headword": "ಮೇಲು",
+          "phone": "mēlu",
+          "roman": "meelu",
+          "meaning": "upper",
+          "definitionId": 294860,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 115203,
+          "headword": "ಮಂಚ",
+          "phone": "manca",
+          "roman": "manca",
+          "meaning": "bed",
+          "definitionId": 170964,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 152785,
+          "headword": "ಹಾಸಿಗೆ",
+          "phone": "hāsige",
+          "roman": "haasige",
+          "meaning": "bed",
+          "definitionId": 204941,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 80323,
+          "headword": "ದಿಂಬು",
+          "phone": "dimbu",
+          "roman": "dimbu",
+          "meaning": "pillow",
+          "definitionId": 308334,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 45610,
+          "headword": "ಕುರ್ಚಿ",
+          "phone": "kurci",
+          "roman": "kurci",
+          "meaning": "chair",
+          "definitionId": 243833,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 123920,
+          "headword": "ಮೇಜು",
+          "phone": "mēju",
+          "roman": "meeju",
+          "meaning": "table",
+          "definitionId": 192154,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 80745,
+          "headword": "ದೀಪ",
+          "phone": "dīpa",
+          "roman": "deepa",
+          "meaning": "lamp",
+          "definitionId": 318083,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 110617,
+          "headword": "ಬೀಗ",
+          "phone": "bīga",
+          "roman": "beega",
+          "meaning": "lock",
+          "definitionId": 326701,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 43525,
+          "headword": "ಕೀಲಿ",
+          "phone": "kīli",
+          "roman": "keeli",
+          "meaning": "key",
+          "definitionId": 337010,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 101699,
+          "headword": "ಪೆಟ್ಟಿಗೆ",
+          "phone": "peṭṭige",
+          "roman": "pettige",
+          "meaning": "box",
+          "definitionId": 290566,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 64278,
+          "headword": "ಚೀಲ",
+          "phone": "cīla",
+          "roman": "ceela",
+          "meaning": "bag",
+          "definitionId": 260244,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 106619,
+          "headword": "ಬಟ್ಟೆ",
+          "phone": "baṭṭe",
+          "roman": "batte",
+          "meaning": "cloth",
+          "definitionId": 179223,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 35127,
+          "headword": "ಕನ್ನಡಿ",
+          "phone": "kannaḍi",
+          "roman": "kannadi",
+          "meaning": "mirror",
+          "definitionId": 313912,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 144464,
+          "headword": "ಸಾಬೂನು",
+          "phone": "sābūnu",
+          "roman": "saaboonu",
+          "meaning": "soap",
+          "definitionId": 251116,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 108579,
+          "headword": "ಬಾಚಣಿಗೆ",
+          "phone": "bācaṇige",
+          "roman": "baacanige",
+          "meaning": "comb",
+          "definitionId": 250375,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 102784,
+          "headword": "ಪೊರಕೆ",
+          "phone": "porake",
+          "roman": "porake",
+          "meaning": "broom",
+          "definitionId": 214297,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 106265,
+          "headword": "ಬಕೆಟ್ಟು",
+          "phone": "bakeṭṭu",
+          "roman": "bakettu",
+          "meaning": "bucket",
+          "definitionId": 285504,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 372,
+          "headword": "ಅಂಗಳ",
+          "phone": "aŋgaḷa",
+          "roman": "anggala",
+          "meaning": "yard",
+          "definitionId": 176405,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 77804,
+          "headword": "ತೋಟ",
+          "phone": "tōṭa",
+          "roman": "toota",
+          "meaning": "garden",
+          "definitionId": 174868,
+          "ordinal": 1,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "words": [
+        {
+          "id": 142101,
+          "headword": "ಸಮಯ",
+          "phone": "samaya",
+          "roman": "samaya",
+          "meaning": "time",
+          "definitionId": 186663,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 155852,
+          "headword": "ಹೊತ್ತು",
+          "phone": "hottu",
+          "roman": "hottu",
+          "meaning": "time",
+          "definitionId": 257301,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 53997,
+          "headword": "ಗಂಟೆ",
+          "phone": "gaṇṭe",
+          "roman": "gante",
+          "meaning": "hour",
+          "definitionId": 217163,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 88320,
+          "headword": "ನಿಮಿಷ",
+          "phone": "nimiṣa",
+          "roman": "nimisha",
+          "meaning": "minute",
+          "definitionId": 218032,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 52350,
+          "headword": "ಕ್ಷಣ",
+          "phone": "kṣaṇa",
+          "roman": "kshana",
+          "meaning": "moment",
+          "definitionId": 183532,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 80497,
+          "headword": "ದಿನ",
+          "phone": "dina",
+          "roman": "dina",
+          "meaning": "day",
+          "definitionId": 245399,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 131930,
+          "headword": "ವಾರ",
+          "phone": "vāra",
+          "roman": "vaara",
+          "meaning": "week",
+          "definitionId": 168171,
+          "ordinal": 6,
+          "pos": "noun"
+        },
+        {
+          "id": 74691,
+          "headword": "ತಿಂಗಳು",
+          "phone": "tiŋgaḷu",
+          "roman": "tinggalu",
+          "meaning": "month",
+          "definitionId": 271896,
+          "ordinal": 3,
+          "pos": "noun"
+        },
+        {
+          "id": 130986,
+          "headword": "ವರ್ಷ",
+          "phone": "varṣa",
+          "roman": "varsha",
+          "meaning": "year",
+          "definitionId": 167272,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 88167,
+          "headword": "ನಿನ್ನೆ",
+          "phone": "ninne",
+          "roman": "ninne",
+          "meaning": "yesterday",
+          "definitionId": 247713,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 87466,
+          "headword": "ನಾಳೆ",
+          "phone": "nāḷe",
+          "roman": "naale",
+          "meaning": "tomorrow",
+          "definitionId": 202886,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 21142,
+          "headword": "ಈಗ",
+          "phone": "īga",
+          "roman": "eega",
+          "meaning": "now",
+          "definitionId": 185780,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 15506,
+          "headword": "ಆಗ",
+          "phone": "āga",
+          "roman": "aaga",
+          "meaning": "then",
+          "definitionId": 258816,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 120805,
+          "headword": "ಮುಂಜಾನೆ",
+          "phone": "munjāne",
+          "roman": "munjaane",
+          "meaning": "early morning",
+          "definitionId": 321507,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 116852,
+          "headword": "ಮಧ್ಯಾಹ್ನ",
+          "phone": "madhyāhna",
+          "roman": "madhyaahna",
+          "meaning": "noon",
+          "definitionId": 314584,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 139508,
+          "headword": "ಸಂಜೆ",
+          "phone": "sanje",
+          "roman": "sanje",
+          "meaning": "evening",
+          "definitionId": 178121,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 127464,
+          "headword": "ರಾತ್ರಿ",
+          "phone": "rātri",
+          "roman": "raatri",
+          "meaning": "night",
+          "definitionId": 302801,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 149089,
+          "headword": "ಸೋಮವಾರ",
+          "phone": "sōma vāra",
+          "roman": "sooma vaara",
+          "meaning": "Monday",
+          "definitionId": 289985,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 115184,
+          "headword": "ಮಂಗಳವಾರ",
+          "phone": "mangaḷa vāra",
+          "roman": "mangala vaara",
+          "meaning": "Tuesday",
+          "definitionId": 219380,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 111076,
+          "headword": "ಬುಧವಾರ",
+          "phone": "budha vāra",
+          "roman": "budha vaara",
+          "meaning": "Wednesday",
+          "definitionId": 324368,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 58412,
+          "headword": "ಗುರುವಾರ",
+          "phone": "guru vāra",
+          "roman": "guru vaara",
+          "meaning": "Thursday",
+          "definitionId": 255229,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 137859,
+          "headword": "ಶುಕ್ರವಾರ",
+          "phone": "śukra vāra",
+          "roman": "shukra vaara",
+          "meaning": "Friday",
+          "definitionId": 257913,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 136445,
+          "headword": "ಶನಿವಾರ",
+          "phone": "śani vāra",
+          "roman": "shani vaara",
+          "meaning": "Saturday",
+          "definitionId": 293018,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 114060,
+          "headword": "ಭಾನುವಾರ",
+          "phone": "bhānu vāra",
+          "roman": "bhaanu vaara",
+          "meaning": "Sunday",
+          "definitionId": 248870,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 124812,
+          "headword": "ಮೊದಲು",
+          "phone": "modalu",
+          "roman": "modalu",
+          "meaning": "before",
+          "definitionId": 180306,
+          "ordinal": 2,
+          "pos": "adverb"
+        }
+      ]
+    },
+    {
+      "id": "directions",
+      "words": [
+        {
+          "id": 26325,
+          "headword": "ಎಡ",
+          "phone": "eḍa",
+          "roman": "eda",
+          "meaning": "left",
+          "definitionId": 221883,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 107498,
+          "headword": "ಬಲ",
+          "phone": "bala",
+          "roman": "bala",
+          "meaning": "right",
+          "definitionId": 303698,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 92414,
+          "headword": "ನೇರ",
+          "phone": "nēra",
+          "roman": "neera",
+          "meaning": "straight",
+          "definitionId": 277136,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 120957,
+          "headword": "ಮುಂದೆ",
+          "phone": "munde",
+          "roman": "munde",
+          "meaning": "ahead",
+          "definitionId": 300841,
+          "ordinal": 2,
+          "pos": "adverb"
+        },
+        {
+          "id": 153066,
+          "headword": "ಹಿಂದೆ",
+          "phone": "hinde",
+          "roman": "hinde",
+          "meaning": "behind",
+          "definitionId": 220373,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 30547,
+          "headword": "ಒಳಗೆ",
+          "phone": "oḷage",
+          "roman": "olage",
+          "meaning": "inside",
+          "definitionId": 178479,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 156030,
+          "headword": "ಹೊರಗೆ",
+          "phone": "horage",
+          "roman": "horage",
+          "meaning": "outside",
+          "definitionId": 177542,
+          "ordinal": 3,
+          "pos": "adverb"
+        },
+        {
+          "id": 124161,
+          "headword": "ಮೇಲೆ",
+          "phone": "mēle",
+          "roman": "meele",
+          "meaning": "on",
+          "definitionId": 237434,
+          "ordinal": 9,
+          "pos": "adverb"
+        },
+        {
+          "id": 48423,
+          "headword": "ಕೆಳಗೆ",
+          "phone": "keḷage",
+          "roman": "kelage",
+          "meaning": "below",
+          "definitionId": 200093,
+          "ordinal": 1,
+          "pos": "adverb"
+        },
+        {
+          "id": 93365,
+          "headword": "ಪಕ್ಕ",
+          "phone": "pakka",
+          "roman": "pakka",
+          "meaning": "side",
+          "definitionId": 202464,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 26807,
+          "headword": "ಎದುರು",
+          "phone": "eduru",
+          "roman": "eduru",
+          "meaning": "opposite",
+          "definitionId": 245183,
+          "ordinal": 1,
+          "pos": "adjective"
+        },
+        {
+          "id": 123224,
+          "headword": "ಮೂಲೆ",
+          "phone": "mūle",
+          "roman": "moole",
+          "meaning": "corner",
+          "definitionId": 238148,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 85325,
+          "headword": "ನಡು",
+          "phone": "naḍu",
+          "roman": "nadu",
+          "meaning": "middle",
+          "definitionId": 185461,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 78806,
+          "headword": "ದಕ್ಷಿಣ",
+          "phone": "dakṣiṇa",
+          "roman": "dakshina",
+          "meaning": "south",
+          "definitionId": 268824,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 101296,
+          "headword": "ಪೂರ್ವ",
+          "phone": "pūrva",
+          "roman": "poorva",
+          "meaning": "east",
+          "definitionId": 251716,
+          "ordinal": 5,
+          "pos": "adjective"
+        },
+        {
+          "id": 97234,
+          "headword": "ಪಶ್ಚಿಮ",
+          "phone": "paścima",
+          "roman": "pashcima",
+          "meaning": "west",
+          "definitionId": 221784,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 152471,
+          "headword": "ಹಾದಿ",
+          "phone": "hādi",
+          "roman": "haadi",
+          "meaning": "path",
+          "definitionId": 261657,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 80015,
+          "headword": "ದಾರಿ",
+          "phone": "dāri",
+          "roman": "daari",
+          "meaning": "way",
+          "definitionId": 311578,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 4304,
+          "headword": "ಅಡ್ಡ",
+          "phone": "aḍḍa",
+          "roman": "adda",
+          "meaning": "across",
+          "definitionId": 285239,
+          "ordinal": 5,
+          "pos": "noun"
+        },
+        {
+          "id": 104734,
+          "headword": "ಪ್ರವೇಶ",
+          "phone": "pravēśa",
+          "roman": "praveesha",
+          "meaning": "entrance",
+          "definitionId": 179473,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 84960,
+          "headword": "ನಕ್ಷೆ",
+          "phone": "nakṣe",
+          "roman": "nakshe",
+          "meaning": "map",
+          "definitionId": 256421,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 149535,
+          "headword": "ಸ್ಥಳ",
+          "phone": "sthaḷa",
+          "roman": "sthala",
+          "meaning": "place",
+          "definitionId": 186592,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 54765,
+          "headword": "ಗಡಿ",
+          "phone": "gaḍi",
+          "roman": "gadi",
+          "meaning": "boundary",
+          "definitionId": 309854,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 509,
+          "headword": "ಅಂಚು",
+          "phone": "añcu",
+          "roman": "anycu",
+          "meaning": "edge",
+          "definitionId": 183461,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 28444,
+          "headword": "ಏಣಿ",
+          "phone": "ēṇi",
+          "roman": "eeni",
+          "meaning": "ladder",
+          "definitionId": 331295,
+          "ordinal": 1,
+          "pos": "noun"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "words": [
+        {
+          "id": 92785,
+          "headword": "ನೋವು",
+          "phone": "nōvu",
+          "roman": "noovu",
+          "meaning": "pain",
+          "definitionId": 185481,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 69582,
+          "headword": "ಜ್ವರ",
+          "phone": "jvara",
+          "roman": "jvara",
+          "meaning": "fever",
+          "definitionId": 289408,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 48091,
+          "headword": "ಕೆಮ್ಮು",
+          "phone": "kemmu",
+          "roman": "kemmu",
+          "meaning": "cough",
+          "definitionId": 266767,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 91507,
+          "headword": "ನೆಗಡಿ",
+          "phone": "negaḍi",
+          "roman": "negadi",
+          "meaning": "cold",
+          "definitionId": 174704,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 31618,
+          "headword": "ಔಷಧ",
+          "phone": "auṣadha",
+          "roman": "aushadha",
+          "meaning": "medicine",
+          "definitionId": 204562,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 119164,
+          "headword": "ಮಾತ್ರೆ",
+          "phone": "mātre",
+          "roman": "maatre",
+          "meaning": "pill",
+          "definitionId": 308188,
+          "ordinal": 6,
+          "pos": "noun"
+        },
+        {
+          "id": 135569,
+          "headword": "ವೈದ್ಯ",
+          "phone": "vaidya",
+          "roman": "vaidya",
+          "meaning": "doctor",
+          "definitionId": 180344,
+          "ordinal": 5,
+          "pos": "noun"
+        },
+        {
+          "id": 63255,
+          "headword": "ಚಿಕಿತ್ಸೆ",
+          "phone": "cikitse",
+          "roman": "cikitse",
+          "meaning": "treatment",
+          "definitionId": 178632,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 56498,
+          "headword": "ಗಾಯ",
+          "phone": "gāya",
+          "roman": "gaaya",
+          "meaning": "wound",
+          "definitionId": 304023,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 73025,
+          "headword": "ತಲೆ",
+          "phone": "tale",
+          "roman": "tale",
+          "meaning": "head",
+          "definitionId": 269464,
+          "ordinal": 7,
+          "pos": "noun"
+        },
+        {
+          "id": 34416,
+          "headword": "ಕಣ್ಣು",
+          "phone": "kaṇṇu",
+          "roman": "kannu",
+          "meaning": "eye",
+          "definitionId": 292607,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 42829,
+          "headword": "ಕಿವಿ",
+          "phone": "kivi",
+          "roman": "kivi",
+          "meaning": "ear",
+          "definitionId": 319846,
+          "ordinal": 1,
+          "pos": "verb"
+        },
+        {
+          "id": 122901,
+          "headword": "ಮೂಗು",
+          "phone": "mūgu",
+          "roman": "moogu",
+          "meaning": "nose",
+          "definitionId": 207475,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 108890,
+          "headword": "ಬಾಯಿ",
+          "phone": "bāyi",
+          "roman": "baayi",
+          "meaning": "mouth",
+          "definitionId": 325593,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 151829,
+          "headword": "ಹಲ್ಲು",
+          "phone": "hallu",
+          "roman": "hallu",
+          "meaning": "tooth",
+          "definitionId": 201528,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 48823,
+          "headword": "ಕೈ",
+          "phone": "kai",
+          "roman": "kai",
+          "meaning": "hand",
+          "definitionId": 260185,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 41205,
+          "headword": "ಕಾಲು",
+          "phone": "kālu",
+          "roman": "kaalu",
+          "meaning": "leg",
+          "definitionId": 182555,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 155694,
+          "headword": "ಹೊಟ್ಟೆ",
+          "phone": "hoṭṭe",
+          "roman": "hotte",
+          "meaning": "stomach",
+          "definitionId": 224450,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 111690,
+          "headword": "ಬೆನ್ನು",
+          "phone": "bennu",
+          "roman": "bennu",
+          "meaning": "back",
+          "definitionId": 322602,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 26851,
+          "headword": "ಎದೆ",
+          "phone": "ede",
+          "roman": "ede",
+          "meaning": "chest",
+          "definitionId": 183259,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 126315,
+          "headword": "ರಕ್ತ",
+          "phone": "rakta",
+          "roman": "rakta",
+          "meaning": "blood",
+          "definitionId": 196251,
+          "ordinal": 4,
+          "pos": "noun"
+        },
+        {
+          "id": 25231,
+          "headword": "ಉಸಿರು",
+          "phone": "usiru",
+          "roman": "usiru",
+          "meaning": "breath",
+          "definitionId": 211171,
+          "ordinal": 5,
+          "pos": "noun"
+        },
+        {
+          "id": 88086,
+          "headword": "ನಿದ್ದೆ",
+          "phone": "nidde",
+          "roman": "nidde",
+          "meaning": "sleep",
+          "definitionId": 214020,
+          "ordinal": 1,
+          "pos": "noun"
+        },
+        {
+          "id": 134131,
+          "headword": "ವಿಶ್ರಾಂತಿ",
+          "phone": "viśrānti",
+          "roman": "vishraanti",
+          "meaning": "rest",
+          "definitionId": 189210,
+          "ordinal": 2,
+          "pos": "noun"
+        },
+        {
+          "id": 17698,
+          "headword": "ಆರೋಗ್ಯ",
+          "phone": "ārōgya",
+          "roman": "aaroogya",
+          "meaning": "health",
+          "definitionId": 240167,
+          "ordinal": 1,
+          "pos": "noun"
+        }
+      ]
+    }
+  ]
+}

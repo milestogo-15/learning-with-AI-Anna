@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "alar": {
+      "root": ".",
+      "framework": "fastapi",
+      "entrypoint": "main:app"
+    },
+    "tutor": {
+      "root": "tutor",
+      "framework": "node",
+      "entrypoint": "server.mjs",
+      "installCommand": "npm ci --ignore-scripts",
+      "buildCommand": "npm run build",
+      "outputDirectory": "public"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/v1/dictionary/:path*", "destination": { "service": "alar" } },
+    { "source": "/health", "destination": { "service": "alar" } },
+    { "source": "/docs/:path*", "destination": { "service": "alar" } },
+    { "source": "/redoc", "destination": { "service": "alar" } },
+    { "source": "/openapi.json", "destination": { "service": "alar" } },
+    { "source": "/(.*)", "destination": { "service": "tutor" } }
+  ]
+}
