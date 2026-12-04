@@ -1,9 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": { "deploymentEnabled": { "anna-vercel-release": false } },
   "framework": null,
   "outputDirectory": "public",
   "installCommand": "npm ci --ignore-scripts",
   "buildCommand": "npm run build",
-  "rewrites": [{ "source": "/api/sarvam/:path*", "destination": "/api/course?voiceProxy=:path*" }],
+  "rewrites": [
+    { "source": "/app.mjs", "destination": "/legacy-practice.mjs" },
+    { "source": "/api/sarvam/:path*", "destination": "/api/course?voiceProxy=:path*" }
+  ],
   "functions": { "api/tutor.js": { "maxDuration": 30 }, "api/course.js": { "maxDuration": 30 } }
 }

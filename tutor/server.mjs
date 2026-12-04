@@ -4,12 +4,12 @@ import { extname } from 'node:path';
 import handler from './api/tutor.js';
 import course from './api/course.js';
 
-const staticFiles = new Set(['/index.html', '/style.css', '/course.mjs', '/course.css', '/course-state.mjs', '/voice.mjs', '/voice-sdk.mjs', '/bengaluru-neighbourhood.jpg', '/app.mjs', '/lessons.mjs', '/practice.mjs', '/vocabulary.json']);
+const staticFiles = new Set(['/index.html', '/style.css', '/course.mjs', '/course.css', '/course-state.mjs', '/voice.mjs', '/voice-sdk.mjs', '/bengaluru-neighbourhood.jpg', '/legacy-practice.mjs', '/lessons.mjs', '/practice.mjs', '/vocabulary.json']);
 const contentTypes = { '.html': 'text/html', '.css': 'text/css', '.mjs': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg' };
 
 async function serve(request, response) {
   const pathname = new URL(request.url, 'http://localhost').pathname;
-  const path = pathname === '/' ? '/index.html' : pathname;
+  const path = pathname === '/' ? '/index.html' : pathname === '/app.mjs' ? '/legacy-practice.mjs' : pathname;
   if (path === '/api/tutor' || path === '/api/course' || path.startsWith('/api/sarvam/')) {
     if (request.method === 'POST') {
       const chunks = [];

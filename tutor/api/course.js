@@ -176,7 +176,7 @@ async function proxyVoice(workerPath) {
 }
 
 async function pronunciation(body) {
-  const key = process.env.SARVAM_MODEL_API_KEY || process.env.SARVAM_API_KEY;
+  const key = process.env.SARVAM_MODEL_API_KEY || process.env.Sarvam_API || process.env.SARVAM_API_KEY;
   if (!key) throw new RequestError(503, 'Audio playback needs SARVAM_API_KEY or SARVAM_MODEL_API_KEY.');
   const course = await curriculum();
   const sets = { phrases: course.phrases, numbers: course.numbers, flashcards: course.flashcards };

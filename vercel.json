@@ -1,5 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": {
+    "deploymentEnabled": {
+      "anna-vercel-release": false
+    }
+  },
   "services": {
     "alar": {
       "root": ".",
@@ -16,11 +21,41 @@
     }
   },
   "rewrites": [
-    { "source": "/api/v1/dictionary/:path*", "destination": { "service": "alar" } },
-    { "source": "/health", "destination": { "service": "alar" } },
-    { "source": "/docs/:path*", "destination": { "service": "alar" } },
-    { "source": "/redoc", "destination": { "service": "alar" } },
-    { "source": "/openapi.json", "destination": { "service": "alar" } },
-    { "source": "/(.*)", "destination": { "service": "tutor" } }
+    {
+      "source": "/api/v1/dictionary/:path*",
+      "destination": {
+        "service": "alar"
+      }
+    },
+    {
+      "source": "/health",
+      "destination": {
+        "service": "alar"
+      }
+    },
+    {
+      "source": "/docs/:path*",
+      "destination": {
+        "service": "alar"
+      }
+    },
+    {
+      "source": "/redoc",
+      "destination": {
+        "service": "alar"
+      }
+    },
+    {
+      "source": "/openapi.json",
+      "destination": {
+        "service": "alar"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "tutor"
+      }
+    }
   ]
 }
