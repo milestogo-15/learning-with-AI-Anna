@@ -4,14 +4,18 @@ import { voiceSession } from './voice.mjs';
 const element = id => document.getElementById(id);
 const escape = value => String(value ?? '').replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
 const view = element('view');
-const dialog = element('account-dialog');
-const state = { page: 'home', lesson: 1, group: 'one-ten', deck: 'people', numberMode: 'say', authenticated: false, config: {}, records: [], busy: false, voice: null };
+const state = { page: 'home', lesson: 1, group: 'one-ten', deck: 'people', numberMode: 'say', config: {}, records: [], voice: null };
 let finishGrade;
-let saveQueue = Promise.resolve();
 let audio;
-const localKey = () => `anna-course:${state.learnerId || 'preview'}`;
-const safeRead = () => { try { return JSON.parse(localStorage.getItem(localKey()) || '[]'); } catch { return []; } };
-const localSave = () => { try { localStorage.setItem(localKey(), JSON.stringify(state.records)); } catch { /* Progress can still sync to the server. */ } };
+const localKey = 'anna-course:preview';
+function readProgress() {
+  try {
+    const records = JSON.parse(localStorage.getItem(localKey) || '[]');
+    return Array.isArray(records) ? records : [];
+  } catch {
+    return [];
+  }
+}
 const status = text => { element('app-status').textContent = text; };
 const button = (text, action, type = 'secondary', attributes = '') => `<button class="${type}" type="button" data-action="${action}" ${attributes}>${text}</button>`;
 const link = (text, page) => `<a class="secondary" href="#${page}">${text}</a>`;
@@ -38,33 +42,11 @@ function restoreSelections() {
 function save(module, contentId, progress) {
   const entry = { module, content_id: contentId, state: progress, updated_at: new Date().toISOString() };
   state.records = [entry, ...state.records.filter(item => item.module !== module || item.content_id !== contentId)];
-  localSave();
-  if (!state.authenticated) return;
-  const learner = state.learnerId;
-  saveQueue = saveQueue.catch(() => {}).then(async () => {
-    if (!state.authenticated || state.learnerId !== learner) return;
-    try { await api('progress', { module, contentId, state: progress }); }
-    catch (error) { status(`${error.message} Your progress is saved on this device.`); }
-  });
-}
-
-async function loadAccount() {
-  const result = await api('session');
-  state.authenticated = result.signedIn;
-  state.learnerId = result.learnerId;
-  state.email = result.email;
-  state.records = safeRead();
-  if (state.authenticated) {
-    const cloud = await api('progress');
-    const queued = state.records.filter(local => {
-      const synced = cloud.find(item => item.module === local.module && item.content_id === local.content_id);
-      return !synced || Date.parse(local.updated_at) > Date.parse(synced.updated_at);
-    });
-    state.records = cloud;
-    for (const local of queued.reverse()) save(local.module, local.content_id, local.state);
-    localSave();
+  try {
+    localStorage.setItem(localKey, JSON.stringify(state.records));
+  } catch {
+    status('This browser could not save your progress.');
   }
-  restoreSelections();
 }
 
 function heading(title, note) {
@@ -160,13 +142,12 @@ function renderAssessment() {
 function renderVoice() {
   const title = state.voiceContext?.title || 'Practice with Anna';
   return `<section class="voice"><div class="panel"><div id="voice-orb" class="voice-orb" aria-hidden="true">◉</div><h1 tabindex="-1">${escape(title)}</h1><p class="muted">Speak naturally and wait for Anna to respond.</p><p id="voice-state" class="voice-state" role="status">Connecting…</p>
-    <div class="actions">${button('Repeat','repeat','secondary','disabled')}${button('Slower','slower','secondary','disabled')}${button('Mute','mute','secondary','disabled aria-pressed="false"')}${button('End practice','end','secondary end')}${button('Try again','retry','primary','hidden')}${button('Sign in','voice-sign-in','secondary','hidden')}</div></div></section>`;
+    <div class="actions">${button('Repeat','repeat','secondary','disabled')}${button('Slower','slower','secondary','disabled')}${button('Mute','mute','secondary','disabled aria-pressed="false"')}${button('End practice','end','secondary end')}${button('Try again','retry','primary','hidden')}</div></div></section>`;
 }
 
 const renderers = { home: renderHome, phrases: renderPhrases, numbers: renderNumbers, flashcards: renderFlashcards, assessment: renderAssessment, voice: renderVoice };
 
 function render() {
-  element('account').textContent = state.authenticated ? 'Account' : 'Sign in';
   view.innerHTML = renderers[state.page]();
 }
 
@@ -209,7 +190,6 @@ function showVoiceState({ phase, canReplay, muted, error }) {
   mute.textContent = muted ? 'Unmute' : 'Mute';
   mute.setAttribute('aria-pressed', String(Boolean(muted)));
   view.querySelector('[data-action="retry"]').hidden = !['disconnected','error'].includes(phase);
-  view.querySelector('[data-action="voice-sign-in"]').hidden = state.authenticated || !state.config.authReady;
 }
 
 async function beginVoice(context) {
@@ -219,8 +199,9 @@ async function beginVoice(context) {
   state.page = 'voice';
   audio?.pause(); status(''); render(); scrollTo(0,0);
   if (old) void old.stop().catch(() => {});
-  if (state.config.voiceMissing?.length) return showVoiceState({ phase: 'error', error: `Voice setup needs ${state.config.voiceMissing.join(', ')}.` });
-  if (!state.authenticated) return showVoiceState({ phase: 'error', error: 'Sign in to start speaking with Anna.' });
+  if (state.config.voiceMissing?.length) return showVoiceState({
+    phase: 'unavailable', error: 'Live voice is currently unavailable. You can continue with the course exercises.',
+  });
   try {
     const config = await api('voice-session', context);
     if (state.voiceContext !== context || state.page !== 'voice') return;
@@ -244,17 +225,6 @@ function leaveVoice() {
   const target = context?.returnTo || 'home';
   if (state.voice && context?.module === 'assessment') save('assessment','course-check',{ cursor: 1 });
   changePage(target);
-}
-
-function accountForm() {
-  const underway = Boolean(state.voice);
-  if (underway) return;
-  const holder = element('account-content');
-  const accountText = `<h2 id="account-title">${state.authenticated ? 'Your account' : 'Sign in to AI Anna'}</h2>`;
-  if (state.authenticated) holder.innerHTML = `${accountText}<p>${escape(state.email)}</p>${button('Sign out','sign-out')}`;
-  else if (!state.config.authReady) holder.innerHTML = `${accountText}<p>Supabase sign-in is unavailable in this preview. You can practise and save progress on this device.</p>`;
-  else holder.innerHTML = `${accountText}<p>Sign in to sync progress across devices and speak with Anna.</p><form id="login" class="account-form"><label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label><label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="256"></label><div class="actions"><button class="primary" type="submit" value="sign-in">Sign in</button><button class="secondary" type="submit" value="sign-up">Create account</button></div><p id="account-status" role="status" class="notice"></p></form>`;
-  if (!dialog.open) dialog.showModal();
 }
 
 function grade(known) {
@@ -290,10 +260,8 @@ view.addEventListener('pointerup', event => {
 document.addEventListener('click', async event => {
   const target = event.target.closest('button');
   if (!target || target.disabled || !state.course) return;
-  if (target.id === 'account') return accountForm();
   const { action, id, module, mode } = target.dataset;
   if (action === 'resume') return homeResume();
-  if (action === 'voice-sign-in') return accountForm();
   if (action === 'voice') return beginVoice({ module, contentId: id, mode, revealed: module === 'flashcards' && flash().revealed,
     returnTo: state.page, title: module === 'general' ? 'Talk to Anna' : view.querySelector('h1').textContent });
   if (action === 'end') return leaveVoice();
@@ -303,13 +271,7 @@ document.addEventListener('click', async event => {
     try { await state.voice?.repeat(action === 'repeat' ? 1 : .72); } catch (error) { status(error.message); }
     return;
   }
-  if (action === 'sign-out') {
-    await saveQueue;
-    try { await api('sign-out',{}); await loadAccount(); dialog.close(); render(); status('Signed out.'); } catch (error) { status(error.message); }
-    return;
-  }
   if (action === 'pronounce') {
-    if (!state.authenticated) return accountForm();
     const activePage = state.page;
     target.disabled = true;
     status('Loading Kannada audio…');
@@ -360,30 +322,13 @@ view.addEventListener('change', event => {
   render();
 });
 
-document.addEventListener('submit', async event => {
-  if (event.target.id !== 'login') return;
-  event.preventDefault();
-  const form = event.target;
-  const data = Object.fromEntries(new FormData(form));
-  const message = element('account-status');
-  form.querySelectorAll('button').forEach(control => { control.disabled = true; });
-  try {
-    const result = await api(event.submitter.value,data);
-    if (result.confirmationRequired) { message.textContent = 'Check your email to confirm your account, then sign in.'; return; }
-    await loadAccount(); dialog.close();
-    if (state.page === 'voice') return beginVoice(state.voiceContext);
-    render(); status('Signed in. Progress sync is active.');
-  } catch (error) { message.textContent = error.message; }
-  finally { form.querySelectorAll('button').forEach(control => { control.disabled = false; }); }
-});
-
 window.addEventListener('hashchange', () => { const page = route(); if (state.course && Object.hasOwn(renderers,page) && page !== 'voice' && state.page !== page) changePage(page); });
 window.addEventListener('pagehide', () => { audio?.pause(); void stopVoice(); });
 
 try {
   [state.course,state.config] = await Promise.all([api('curriculum'),api('config')]);
-  if (state.config.authReady) { try { await loadAccount(); } catch (error) { status(error.message); } }
-  else { state.records = safeRead(); restoreSelections(); }
+  state.records = readProgress();
+  restoreSelections();
   state.page = Object.hasOwn(renderers,route()) && route() !== 'voice' ? route() : 'home';
   render();
 } catch (error) {
