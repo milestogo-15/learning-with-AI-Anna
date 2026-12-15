@@ -26,6 +26,7 @@ progress{appearance:none;height:9px;border:0;border-radius:10px;overflow:hidden;
 .phrase-tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px}.course-examples .phrase-tools{margin-top:auto}.word-help{padding-inline:10px;font-size:.88rem}.lesson-hint{margin-top:9px;color:var(--muted);font-size:.88rem}.roman,.script{user-select:text;-webkit-user-select:text;cursor:text}.word-card[hidden]{display:none}.word-card{position:fixed;z-index:5;bottom:16px;right:16px;width:min(420px,calc(100% - 24px));max-height:min(75dvh,560px);overflow:auto;overscroll-behavior:contain;padding:16px;background:var(--paper);color:var(--ink);border:1px solid #b6c9ad;border-radius:19px;box-shadow:0 8px 32px #153c3333}.word-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.word-top h2{font-size:1.2rem}.word-top .btn{min-height:44px;padding-inline:11px}.word-choices{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.word-choices:empty{display:none}.word-chip{font-size:.88rem;min-height:44px;padding-inline:11px}.word-chip[aria-pressed="true"]{background:var(--pale);border-color:#9eb695}.lookup-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 13px;margin-top:8px}.lookup-head strong{font-size:1.65rem}.lookup-head span{color:var(--muted)}.lookup-content p{margin-top:5px}.lookup-content h3{margin-top:14px;font-size:1rem}.lookup-examples{list-style:none;padding:0;margin:7px 0 10px;display:grid;gap:8px}.lookup-examples li{background:var(--pale);border-radius:10px;padding:8px 10px}.lookup-examples li>*{display:block}.lookup-examples span{font-size:.9rem}.lookup-examples span:last-child{color:var(--muted)}
 .saved-words{border-top:1px solid var(--line);margin-top:16px;padding-top:15px}.saved-words h3{font-size:1rem}.saved-words p{color:var(--muted);font-size:.87rem;margin-top:6px}.saved-words ul{list-style:none;padding:0;margin:9px 0 0;display:flex;gap:5px;flex-wrap:wrap}.word-save{margin-top:8px}.word-save:empty{display:none}
 @media(pointer:coarse){.lookup-token{text-decoration:underline dotted;text-underline-offset:.18em;text-decoration-color:#6f8a75;cursor:pointer}}
+.audio-settings{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:12px;font-size:.92rem;font-weight:750}.audio-settings select{flex:0 1 11rem;max-width:100%}
 footer{display:flex;flex-wrap:wrap;gap:7px 16px;padding:26px 0 22px;font-size:.82rem;color:var(--muted)}footer p{flex-basis:100%}
 @media(max-width:770px){.top{display:grid;grid-template-columns:1fr auto;gap:9px;padding:12px 0}.top nav{grid-row:2;grid-column:1/-1;justify-content:space-between}.top nav a{flex:1;text-align:center;padding:8px 10px;font-size:.91rem}.hero{grid-template-columns:1fr;gap:15px;margin:22px 0 18px}.goal{padding:11px 14px}.hero p{margin-top:7px}.workspace{grid-template-columns:1fr}.selector ol{grid-template-columns:repeat(2,minmax(0,1fr))}.selector .item{font-size:.84rem}.panel-head{margin-bottom:13px}}
 @media(max-width:770px){.course-workspace{grid-template-columns:1fr}.syllabus{display:none}.course-compact{display:block}.syllabus-title{border-bottom:0;padding:0 0 10px}.course-compact .select-label{gap:5px}}
@@ -43,7 +44,18 @@ footer{display:flex;flex-wrap:wrap;gap:7px 16px;padding:26px 0 22px;font-size:.8
 </div></header>
 <main class="shell" id="main" tabindex="-1">
   <section class="hero" aria-labelledby="title"><div><h1 id="title"></h1><p id="subtitle"></p></div>
-    <div class="goal"><div class="goal-line"><span>Daily goal</span><span id="daily-label"></span></div><progress id="daily" max="30" aria-label="Daily practice goal"></progress></div>
+    <div class="goal">
+      <div class="goal-line"><span>Daily goal</span><span id="daily-label"></span></div>
+      <progress id="daily" max="30" aria-label="Daily practice goal"></progress>
+      <div class="audio-settings">
+        <label for="audio-pace">Audio pace</label>
+        <select id="audio-pace">
+          <option value="1">Practice · 1×</option>
+          <option value="1.2" selected>Everyday · 1.2×</option>
+          <option value="1.35">Fast · 1.35×</option>
+        </select>
+      </div>
+    </div>
   </section>
   <div id="lesson"></div>
   <noscript>Turn on JavaScript in your browser to practise. This course runs offline.</noscript>
@@ -178,6 +190,7 @@ const chapters = modules.flatMap(module => module.chapters);
 const state = {section:'course', chapter:0, attempts:{}, scene:0, turn:0, range:0, number:0, batch:0, word:0, reveal:false, review:false, message:''};
 const lesson = byId('lesson');
 const audio = new Audio();
+const paceControl = byId('audio-pace');
 const wordCard = byId('word-card');
 const wordKey = text => text.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}\u200c\u200d]+/gu,' ').trim();
 const wordIndex = new Map();
@@ -223,6 +236,9 @@ function readProgress() {
   return initial;
 }
 const progress = readProgress();
+if ([...paceControl.options].some(option => option.value === progress.audioPace)) {
+  paceControl.value = progress.audioPace;
+}
 if (chapters[progress.chapter]) state.chapter = progress.chapter;
 if (course.batches[progress.batch]) state.batch = progress.batch;
 if (ranges[progress.range]) state.range = progress.range;
@@ -230,6 +246,18 @@ if (ranges[progress.range]) state.range = progress.range;
 function persist() {
   try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch { /* Practice remains available in this tab. */ }
 }
+
+function applyAudioPace() {
+  const rate = Number(paceControl.value);
+  audio.defaultPlaybackRate = rate;
+  audio.playbackRate = rate;
+}
+paceControl.addEventListener('change', () => {
+  applyAudioPace();
+  progress.audioPace = paceControl.value;
+  persist();
+});
+
 function award(activity, xp) {
   const today = localDate();
   if (today !== progress.dated) {
@@ -516,6 +544,7 @@ function play(text) {
   }
   audio.pause();
   audio.src = 'data:audio/mpeg;base64,' + clip;
+  applyAudioPace();
   audio.play().catch(() => { byId('feedback').textContent = 'Audio could not play. Tap Listen again.'; });
 }
 function wrap(index, length) { return (index + length) % length; }
