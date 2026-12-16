@@ -27,7 +27,7 @@ progress{appearance:none;height:9px;border:0;border-radius:10px;overflow:hidden;
 .saved-words{border-top:1px solid var(--line);margin-top:16px;padding-top:15px}.saved-words h3{font-size:1rem}.saved-words p{color:var(--muted);font-size:.87rem;margin-top:6px}.saved-words ul{list-style:none;padding:0;margin:9px 0 0;display:flex;gap:5px;flex-wrap:wrap}.word-save{margin-top:8px}.word-save:empty{display:none}
 .lookup-token{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:#6f8a75;cursor:pointer}.lookup-token:hover{text-decoration-color:var(--deep);text-decoration-style:solid}@media(pointer:fine){.flash .lookup-token{text-decoration:none}}
 .audio-settings{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:12px;font-size:.92rem;font-weight:750}.audio-settings select{flex:0 1 11rem;max-width:100%}
-footer{display:flex;flex-wrap:wrap;gap:7px 16px;padding:26px 0 22px;font-size:.82rem;color:var(--muted)}footer p{flex-basis:100%}
+footer{display:flex;flex-wrap:wrap;gap:7px 16px;padding:26px 0 22px;font-size:.82rem;color:var(--muted)}
 @media(max-width:770px){.top{display:grid;grid-template-columns:1fr auto;gap:9px;padding:12px 0}.top nav{grid-row:2;grid-column:1/-1;justify-content:space-between}.top nav a{flex:1;text-align:center;padding:8px 10px;font-size:.91rem}.hero{grid-template-columns:1fr;gap:15px;margin:22px 0 18px}.goal{padding:11px 14px}.hero p{margin-top:7px}.workspace{grid-template-columns:1fr}.selector ol{grid-template-columns:repeat(2,minmax(0,1fr))}.selector .item{font-size:.84rem}.panel-head{margin-bottom:13px}}
 @media(max-width:770px){.course-workspace{grid-template-columns:1fr}.syllabus{display:none}.course-compact{display:block}.syllabus-title{border-bottom:0;padding:0 0 10px}.course-compact .select-label{gap:5px}}
 @media(max-width:460px){.course-examples{grid-template-columns:1fr}.word-card{right:12px;bottom:12px;max-height:53dvh}}
@@ -66,11 +66,9 @@ footer{display:flex;flex-wrap:wrap;gap:7px 16px;padding:26px 0 22px;font-size:.8
   </section>
   <div id="lesson"></div>
   <noscript>Turn on JavaScript in your browser to practise. This course runs offline.</noscript>
-  <footer><p>Progress is saved in this browser. Anna’s voice is synthesized and plays offline. The Speak button uses your browser’s speech recognition, which may send your recording to the browser’s maker.</p>
-    <a href="https://huggingface.co/SYSPIN/vits_Kannada_Male">Kannada voice by SYSPIN, IISc Bengaluru</a>
-    <a href="https://github.com/alar-dict/data/tree/8651ccf8e92184ca17e234eeb6c947d8d52dd5c4">Alar dictionary by V. Krishna</a>
-    <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>
-    <a href="https://hasp.ub.uni-heidelberg.de/catalog/view/736/1242/90904#page=303">Kannada number reference</a>
+  <footer>
+    <span>Kannada voice: <a href="https://huggingface.co/SYSPIN/vits_Kannada_Male">SYSPIN, IISc Bengaluru</a></span>
+    <span>Dictionary: <a href="https://github.com/alar-dict/data/tree/8651ccf8e92184ca17e234eeb6c947d8d52dd5c4">Alar by V. Krishna</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>)</span>
   </footer>
 </main>
 <aside class="word-card" id="word-card" aria-labelledby="word-heading" hidden>
