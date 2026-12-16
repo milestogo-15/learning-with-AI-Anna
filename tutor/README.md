@@ -2,6 +2,10 @@
 
 AI Anna serves three course modules and a spoken course check. The Node app reads its curriculum from the existing Alar-backed Supabase project. Learners can start immediately and progress saves in the current browser. The separate dictionary API continues to provide the Alar corpus.
 
+## Conversations and letters
+
+`public/index.html` is the live, self-contained course page. In **Conversations**, learners read a dialogue, then practise it with AI Anna. He speaks the partner's lines with the bundled SYSPIN (IISc) audio, and the learner answers from an English prompt. Replies are checked in the page against the scripted line, accepted variants and loose Roman spelling. Spoken replies use the browser's speech recognition, and typed replies work everywhere. **Letters** covers the vowels and consonants. `course-page.test.mjs` fails if any dialogue word has no Word help meaning.
+
 ## Run locally
 
 Use Node.js 22. From this folder, run `npm ci --ignore-scripts`, `npm run build`, and `npm start`. Open `http://localhost:3000`. Local development uses the bundled curriculum when the Supabase settings are empty. To read the hosted curriculum, set `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` in `.env.local`.
