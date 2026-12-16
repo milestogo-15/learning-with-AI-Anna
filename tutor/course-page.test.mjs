@@ -70,3 +70,21 @@ test('the letter guide covers every vowel and consonant, and flags the ones with
   assert.deepEqual(consonants.filter(row => !clips[row[3]]).map(row => row[0]), ['ಘ', 'ಙ', 'ಛ', 'ಝ', 'ಞ', 'ಢ']);
   for (const row of consonants) if (row[3]) assert.ok(row[3].includes(row[0]), row[3]);
 });
+
+test('AI Anna answers every learner turn with more than a bare “sari”, using recorded audio and known words', () => {
+  const { annaLines, sceneLines } = new Function(`${between('const isYours =', 'const currentScene =')}
+    ${between('const annaReplies =', 'function annaBubble(')}; return { annaLines, sceneLines };`)();
+  for (const scene of course.scenes) {
+    assert.equal(sceneLines(scene).filter(line => line[0] === 'you').length, scene.turns.filter(turn => turn[0] === 'you').length);
+    scene.turns.forEach((turn, i) => {
+      if (turn[0] !== 'you') return;
+      const lines = annaLines(scene, i);
+      assert.ok(lines.length && lines.some(line => key(line[0]) !== 'ಸರಿ'), `${scene.id}:${i}`);
+      for (const [kn, roman, english] of lines) {
+        assert.ok(clips[kn], `No audio for ${kn}`);
+        assert.ok(english);
+        for (const word of `${key(kn)} ${key(roman)}`.split(' ')) assert.ok(wordIndex.get(word)?.meaning, word);
+      }
+    });
+  }
+});
